@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@keyframes pulse-slow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 30px 10px rgba(16, 185, 129, 0.3);
+    transform: scale(1.02);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 2s ease-in-out infinite;
+}
+
+/* Hide print-only elements on screen */
+@media print {
+  body * { visibility: hidden; }
+}
